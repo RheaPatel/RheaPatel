@@ -1,6 +1,6 @@
 ### Hi, I'm Rhea
 
-Product person in San Francisco. I work on AI products by day (now NVIDIA, before that GitHub Copilot at Microsoft). I like to build
+Applied AI research @ NVIDIA, previously GitHub Copilot @ Microsoft. Concert-goer, skier, fitness obsessive. When I'm bored irl, I build.
 
 **Things you can try**
 
