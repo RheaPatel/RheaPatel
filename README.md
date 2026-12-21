@@ -1,6 +1,6 @@
 ### Hi, I'm Rhea
 
-Applied AI research @ NVIDIA, previously GitHub Copilot @ Microsoft. Concert-goer, skier, fitness obsessive. When I'm bored irl, I build.
+Applied AI research @ NVIDIA, previously GitHub Copilot, Microsoft. Concert-goer, skier, fitness obsessive. When I'm bored irl, I build.
 
 **Things you can try**
 
